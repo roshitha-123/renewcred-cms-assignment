@@ -100,14 +100,24 @@ JWT_SECRET=your_secret_key
 ## Sample Credentials
 
 Email:
-
-admin@example.com
-
+admin@gmail.com
 Password:
-
-your_password
+admin123
 
 ---
+## Creating an Admin User
+
+Since MongoDB data is not included in the repository, create an admin account by sending a POST request to:
+
+POST http://localhost:5000/api/v1/auth/register
+
+Request Body:
+
+{
+  "username": "Admin",
+  "email": "admin@gmail.com",
+  "password": "admin123"
+}
 
 ## Architecture Overview
 
